@@ -14,5 +14,4 @@
 
 - [Overview](https://github.com/MiloTheirself/module-lit-capture/wiki/Workflow#Overview). [...]
 - [Requirements](https://github.com/MiloTheirself/module-lit-capture/wiki/Workflow#Requirements). [...]
-- [Limitations](https://github.com/MiloTheirself/module-lit-capture/wiki/Workflow#Limitations). [...]
-<br>
+- [Limitations](https://github.com/MiloTheirself/module-lit-capture/wiki/Workflow#Limitations). [...]<br>
