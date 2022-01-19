@@ -1,16 +1,19 @@
 <br>
 
-**Introduction**  
-[What is module for?](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#what-is-module-for)  
-[Getting Started](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#getting-started)
+**Introduction**
 
-**Components**  
-[Interface](#). [...]  
-[Lifecycle](#). [...]  
+- [What is module for?](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#what-is-module-for)
+- [Getting Started](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#getting-started)
 
-**Workflow**  
-[Overview](#). [...]  
-[Requirements](#). [...]  
-[Limitations](#). [...]  
+**Components**
+
+- [Interface](#). [...]
+- [Lifecycle](#). [...]
+
+**Workflow**
+
+- [Overview](#). [...]
+- [Requirements](#). [...]
+- [Limitations](#). [...]
 
 <br>
