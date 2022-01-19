@@ -1,7 +1,9 @@
+<br>
+
 **Introduction**
 
-- [What is module for?](#)
-- [Getting Started](#)
+- [What is module for?](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#what-is-module-for)
+- [Getting Started](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#getting-started)
 
 **Components**
 
@@ -13,3 +15,5 @@
 - [Overview](#). [...]
 - [Requirements](#). [...]
 - [Limitations](#). [...]
+
+<br>
