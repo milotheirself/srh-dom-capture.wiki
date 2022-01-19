@@ -1,6 +1,6 @@
 Welcome to the module-lit-capture wiki!
 
-## What is Lit?
+## What is module for?
 
 [...]
 
