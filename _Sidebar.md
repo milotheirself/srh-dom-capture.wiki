@@ -2,7 +2,7 @@
 
 **Introduction**
 
-- [What is module for?](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#what-is-module-for)
+- [What is this module for?](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#what-is-this-module-for)
 - [Getting Started](https://github.com/MiloTheirself/module-lit-capture/wiki/Introduction#getting-started)
 
 **Components**
