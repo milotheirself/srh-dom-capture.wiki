@@ -1,6 +1,6 @@
 Welcome to the module-lit-capture wiki!
 
-## What is module for?
+## What is this module for?
 
 [...]
 
